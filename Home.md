@@ -1,3 +1,22 @@
+# Script to auto merge develop/feature branched with master
+## STEPS
+```
+1: Create automerge.sh file on your system
+```
+```
+2: Add All RepoPaths of your repo's
+```
+```
+3: Change github username and password
+```
+```
+4: Change master branch name
+```
+```
+5: Run ./automerge.sh
+```
+
+## automerge.sh 
 ```
 #!/usr/bin/expect -f
 
