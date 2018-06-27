@@ -60,3 +60,45 @@ do
   fi
 done
 ```
+
+
+
+# Output
+```
+root@ITPL-LPTP-038:/var/www/html/educomp/kapil# ./auto-merge.sh 
+INIT MERGE STEPS FOR REPO: 
+PUSH URL =  https://<username>:<password>@github.com/kapil019/git-test  AND CURRENT BRANCH =  . develop
+Automatically merging commit from develop rippling to master
+CHECKOUT BRANCH master
+From https://github.com/kapil019/git-test
+ * branch            develop    -> FETCH_HEAD
+Already up-to-date.
+Switched to branch 'master'
+Your branch is up-to-date with 'origin/master'.
+TAKE PULL OR master
+remote: Counting objects: 3, done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), done.
+From https://github.com/kapil019/git-test
+ * branch            master     -> FETCH_HEAD
+Updating 1995b8a..06c2d5d
+Fast-forward
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+GO BACK TO CURRECT BRANCH develop
+Switched to branch 'develop'
+Your branch is ahead of 'origin/develop' by 5 commits.
+  (use "git push" to publish your local commits)
+MERGE master INTO develop
+Updating 1995b8a..06c2d5d
+Fast-forward
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+PUSH MERGE CHANGES TO develop
+Total 0 (delta 0), reused 0 (delta 0)
+remote: This repository moved. Please use the new location:
+remote:   https://github.com/kapil019/git-automerge.git
+To https://<username>:<password>@github.com/kapil019/git-test
+   1995b8a..06c2d5d  develop -> develop
+```
