@@ -1,4 +1,4 @@
-# Script to auto merge develop/feature branched with master
+# Script to auto merge develop/feature branch with master
 ## STEPS
 ```
 1: Create automerge.sh file on your system
